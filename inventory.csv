@@ -1,0 +1,3 @@
+ingredient,unit,stock,reorder_point,target_stock
+Coffee beans,kg,7,5,10
+Oat milk,L,12,4,16
